@@ -1,0 +1,24 @@
+# Comando de inicio
+run = "python bot.py"
+
+# Archivos ocultos
+hidden = [".config", "**/__pycache__", "**/.cache", "*.lock"]
+
+# Variables de entorno
+[env]
+PYTHONPATH = "."
+PYTHONUNBUFFERED = "1"
+
+# Configuración de la consola
+[console]
+run = "python bot.py"
+
+# Configuración del servidor web
+[webview]
+port = 8080
+disabled = false
+
+# Configuración de despliegue
+[deployment]
+run = ["python", "bot.py"]
+build = ["pip", "install", "-r", "requirements.txt"]
